@@ -104,6 +104,9 @@ INSTANCE = {
     "ShoreWidth": 40.0,
     "ShoreBlend": 10.0,
     "ShorePatchShare": 0.3,
+    # No beech litter blended into the sand: against the hard line its patches read as dark sand (operator, 2026-11-28;
+    # #272). The blown leaves on the sand (SAND_LITTER_VARIANTS, Landscape Grass) are untouched.
+    "LitterMix": 0.0,
 }
 MOSS_NOISE_CM = 2000.0  # feature size of the noise that places moss
 MACRO_NOISE_CM = matgraph.FLOOR_MACRO_NOISE_CM
