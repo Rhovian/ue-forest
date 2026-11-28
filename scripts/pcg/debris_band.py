@@ -57,9 +57,13 @@ PILES_PER_HA = 900  # per anchor variant; 5 x 1,000/ha peaked at 37-55 GB after 
 # (pieces around the anchor, patch length cm, patch width cm) per anchor variant: piles of one size at one spacing read
 # as a pattern from above, so they run from a few sticks to a heap.
 PILES = [(10, 300, 150), (18, 450, 200), (28, 600, 250), (44, 800, 300), (70, 1100, 350)]
-PILE_LOGS = 0.05  # share of the logs' weights in a pile's palette: about one weathered log in eight piles; 0.2 walled the beach
-TRUNKS_PER_HA = 800  # over the whole sand this gave a trunk every few metres of the broad north-west flat (#230);
-# 300 over the whole sand left the beach view without any; hence 800 within TRUNK_REACH of the forest foot
+# Share of the logs' weights in a pile's palette. 0.2 walled the beach; 0.05 (one log in eight piles) placed ~240 of the
+# ~400 bleached trunks, still too many big fallen trees on the sand (operator, 2026-11-28): one in ~27 piles.
+PILE_LOGS = 0.015
+# Over the whole sand 800 gave a trunk every few metres of the broad north-west flat (#230), and 300 left the beach view
+# without any; hence a density within TRUNK_REACH of the forest foot. At 800 there (~400 trunks island-wide, a third of
+# them the 17 m tree) the beach was lined with big fallen trees (operator, 2026-11-28: tune them down).
+TRUNKS_PER_HA = 300
 TRUNK_PRIORITY, STICK_PRIORITY = 55, 60  # lower numbers place first
 mel = unreal.MaterialEditingLibrary
 
