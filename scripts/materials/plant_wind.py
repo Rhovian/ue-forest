@@ -22,6 +22,10 @@ CALM_HORNBEAM = {"Wind Noise Strength": 0.15, "Wind Gust Strength": 0.15, "Wind 
 
 IVY_CALM = {"Local Primary Wind Strength": 0.15, "Local Secondary Wind Strength": 0.15}  # was 1.0, 1.0
 IVY = "/Game/Fab/Megascans/Plants/English_Ivy_xfcnebhqx/Medium/xfcnebhqx_tier_2/Materials/"
+# The Fab lady fern, beech fern and meadow grass, on the ivy's former 1.0: at `lake_shore` they shook far more than the
+# sword ferns among them (operator, 2026-11-28).
+FAB_CALM = {"Local Primary Wind Strength": 0.4, "Local Secondary Wind Strength": 0.4}  # was 1.0, 1.0
+FAB = "/Game/Fab/Megascans/Plants/"
 
 # The sword fern's own values (MI_Fern_01), whose motion reads right (operator, 2026-11-26).
 FERN_CALM = {"Wind Noise Strength": 0.2, "Wind Gust Strength": 0.4, "Wind Gust Noise Strength": 0.3}
@@ -31,6 +35,12 @@ WIND = {
     # Ground ivy carpet, biome_variants.IVY_VARIANTS.
     f"{IVY}MI_xfcnebhqx": IVY_CALM,
     f"{IVY}MI_xfcnebhqx_Billboard": IVY_CALM,
+    # FERN_VARIANTS, BEECH_FERN_VARIANTS, BASE_PLANT_VARIANTS, SAND_EDGE_VARIANTS, GRASS_VARIANTS, LAKE_REED_VARIANTS.
+    **{f"{FAB}{path}{suffix}": FAB_CALM for path in (
+        "Lady_Fern_wdvlditia/Medium/wdvlditia_tier_2/Materials/MI_wdvlditia",
+        "Beech_Fern_vmkpdbeia/Medium/vmkpdbeia_tier_2/Materials/MI_vmkpdbeia",
+        "Rough_Meadow_Grass_skFjJ/Medium/skFjJ_tier_2/Materials/MI_skFjJ",
+    ) for suffix in ("", "_Billboard")},
     # Electric Dreams plants still on the sample's 0.5 / 3.0 / 0.3 (noise, gust, gust noise): at `clearing` they swayed
     # far more than the ferns beside them. GROUNDCOVER_VARIANTS (the landscape grass) and UNDERGROWTH_VARIANTS.
     **{f"{ED}{path}": FERN_CALM for path in (
@@ -42,6 +52,20 @@ WIND = {
         "VariegatedCroton/MI_VariegatedCroton_01",
         "WhiteWindflower/MI_WhiteWindflower_01",
         "WhiteWindflower/MI_WhiteWindflower_02",
+    )},
+    # The rest of the Electric Dreams plants still on the sample's strong wind (gust 0.7-1.5, the sword fern's 0.4).
+    # Dropping the frond cards (#271), whose material has no wind, set most deer ferns swaying at gust 1.5 (operator,
+    # 2026-11-28: far more plants shaking). DEER_FERN_VARIANTS, UNDERGROWTH_VARIANTS, LAKE_PLANT_VARIANTS.
+    **{f"{ED}{path}": FERN_CALM for path in (
+        "SilverLadyFern/MI_SilverLadyFern_01",  # was 0.1 / 1.5 / 0.5
+        "Amaryllis/MI_Amaryllis_01",  # 0.5 / 1.1 / 0.3
+        "CanePalm/MI_CanePalm_01",  # 0.3 / 1.0 / 0.3
+        "Taro/MI_Taro_01",  # 1.5 / 1.0 / 0.05
+        "CatPalm/MI_CatPalm_01",  # 0.5 / 0.9 / 0.3
+        "ZamiaPalm/MI_ZamiaPalm_01",  # 0.5 / 0.9 / 0.3
+        "DragonTree/MI_DragonTree_01",  # 0.5 / 0.8 / 0.5
+        "Periwinkle/MI_Periwinkle_01",  # 0.5 / 0.7 / 0.3
+        "BroadleafLadyPalm/MI_BroadleafLadyPalm_01",  # 0.5 / 0.7 / 0.3
     )},
 }
 
