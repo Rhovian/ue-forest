@@ -16,7 +16,7 @@ UE 5.8 C++ project on one Mac, coordinated by Niles. Decisions behind these rule
 - The lead settles choices the operator hasn't spoken to, guided by the doc, including grilling issues, research choices and the doc's open questions. It records each on its issue in neutral wording, never quoting the operator, as "Lead ruling (date): …" or "Operator decision (date): …".
 - Going against a recorded operator decision is a departure: the lead labels the issue `needs-operator`, says what and why, and works on other issues until the operator rules. The references' "Ignore" lists are guidance, not decisions.
 - Work that spans several decision areas (for example canopy, ground cover, palette, moss) is split into separate issues before it starts.
-- Assets are limited to free Fab listings (docs/art-direction.md). When a reference needs one that is not installed, the lead opens an issue labelled `operator:asset` naming the listing, the export settings and the target `/Game` path, uses the documented fallback meanwhile, and moves on.
+- When a reference needs an asset that is not installed, the lead opens an issue labelled `operator:asset` naming the listing, the export settings and the target `/Game` path, uses the documented fallback meanwhile, and moves on.
 
 ## Running autonomously
 
