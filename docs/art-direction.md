@@ -17,8 +17,8 @@ The concept art below is out of reach with the assets we have, so the build impr
 
 ## Rules for agents
 
-- **A reference shows intent, not a spec.** Take only what each image's notes say to take. Image models make up plants, props and terrain that no free Fab asset can deliver.
-- **Asset limit: free on Fab.** Anything in a reference must be buildable from assets listed Free on Fab (the operator acquires and checks each licence dialog), plus materials, lighting and Niagara. Already-installed assets are a subset, not the limit. A subject with no free listing is ignored, not faked.
+- **A reference shows intent, not a spec.** Take only what each image's notes say to take. Image models make up plants, props and terrain that no available asset can deliver.
+- **Assets come from Fab.** Anything in a reference must be buildable from Fab assets (the operator acquires and checks each licence dialog), plus materials, lighting and Niagara. Already-installed assets are a subset, not the limit. A subject with no available listing is ignored, not faked.
 - **Every reference has notes** (see the template at the end): what to take, what to ignore, and 2–4 observable targets.
 - **Reference names match review views** (#30) and harness points (`scripts/measure/baseline.py`): `interior`, `canopy_up`, `beach`, `lake_shore`, `high_point`, plus `edge_in`, `edge_out`, `clearing`, `stream_bank`.
 - Images live in `docs/art-direction/<view>_NN.png` (LFS).
@@ -60,14 +60,14 @@ Why each is excluded, so the list can change when a reason does:
 | Excluded | Reason |
 |---|---|
 | conifers, birch, palm trees | beech is the main tree, with hornbeam and elderberry (operator, 2026-11-08, superseding the #9 beech-only ruling); Electric Dreams understory plants, small palms included, are allowed on the floor |
-| hanging moss | #9 puts it in a later layer; no free asset verified (`forest-lushness.md` §6) |
+| hanging moss | #9 puts it in a later layer; no asset verified (`forest-lushness.md` §6) |
 | sand dunes | ruling 2026-11-06: beach strip only |
 | glowing plants, glowing mushrooms, fairies | ruling 2026-11-06: Enchanted, not Fantasy |
 | stone path, stairs, ruins, buildings, fence | no built structures; the footpath is a vegetation-free corridor |
 | people, animals | wildlife out of scope (#9) |
 | snow, autumn colors | #9: summer |
 
-Subjects already installed (safe to name; anything else must have a free Fab listing): *European beech (smooth grey bark, high domed crowns), beech fern, English ivy, white wood anemone, low glossy-leaved shrubs, mossy fallen trunks, old mossy stumps, flat pale limestone slabs, red-capped white-spotted mushrooms, brown bolete mushrooms, dry brown beech leaf litter, thick green moss floor, rocky pale sand.*
+Subjects already installed (safe to name; anything else must have a Fab listing): *European beech (smooth grey bark, high domed crowns), beech fern, English ivy, white wood anemone, low glossy-leaved shrubs, mossy fallen trunks, old mossy stumps, flat pale limestone slabs, red-capped white-spotted mushrooms, brown bolete mushrooms, dry brown beech leaf litter, thick green moss floor, rocky pale sand.*
 
 ## Shots
 
@@ -172,23 +172,23 @@ Aerial view from 60 m above a small low island in the Baltic Sea at early mornin
 
 - Mist in hollows, sun shafts, deep shade, saturation: fog, exposure and grade (#35)
 - Glowing motes in the shafts and blue/violet wisps: a Niagara particle system (new work, not on the map yet)
-- Blue/violet flowers: free Fab plant listings (bluebell, violet or similar), see gaps
+- Blue/violet flowers: Fab plant listings (bluebell, violet or similar), see gaps
 - Dew and wet sheen on moss: the moss coating and floor material (#34, `forest_floor.py`), used sparingly
 
 Not in scope: glowing plants or mushrooms, oversized trees, creatures (#9 keeps fantasy elements for a later layer).
 
-## Gaps to fill from free Fab listings
+## Gaps to fill from Fab listings
 
-The references will show things the installed set lacks. Each one is a #33 search for a free listing, not something for agents to fake. If no free listing exists, the fallback is noted.
+The references will show things the installed set lacks. Each one is a #33 search for a listing, not something for agents to fake. If no listing exists, the fallback is noted.
 
-- bleached, weathered fallen trunks for the sand. The two driftwood listings checked (2026-11-06) are paid. Fallback: the installed fallen trunks with a bleached, moss-free material variant
+- bleached, weathered fallen trunks for the sand. Two driftwood listings were found (2026-11-06). Fallback: the installed fallen trunks with a bleached, moss-free material variant
 - edge beech variants with exposed roots. Fallback: new PVE exports from the free Megaplants European Beech (Beech A–D are upright forest trees)
 - a second fern and shrub silhouette (one mesh each today). Candidates: Lady Fern (`forest-lushness.md` §6). Megaplants Common Hazel would be a strong shrub layer, but it is a second species, so it needs a #9 ruling
 - moss clumps with height (the floor moss is a flat material). Candidates: Mossy Forest Boulder (§6). Nordic Forest Ledge Moss was tried and rejected: it reads as pale stone plates (#32), and was removed (#68); no free cushion-moss listing was found (#33)
 - blue and violet woodland flowers (bluebell, violet or similar) for the enchanted colour accents
 - grass for the meadow-fringe stretches of coast (`edge_in_04`, `high_point_01`)
 - surface roots: mossy beech roots running across the floor and onto the sand (`transition_ground_02`); Beech A–D root flares end at the ground
-- sparse beach grass at the top of the sand, if wanted (not excluded; needs a free listing)
+- sparse beach grass at the top of the sand, if wanted (not excluded; needs a listing)
 
 ## Open questions for the operator
 
@@ -264,7 +264,7 @@ Picked by the operator, 2026-11-06. Style reference for every shot after the fir
 ### edge_in_04.png — Midjourney, `edge_in` gradual-thinning variant, image 1 of 4
 - Take: a stretch of coast where the sand meets a **grassy meadow fringe** with moss, ferns and bluebells, scattered tall beech standing apart, and fallen logs lying across the grass, before the closed misty forest; mist pooling at the forest wall.
 - Ignore: the watermark text in the bottom corners; the blue sky and hard light (enchantment is tuned later); the very pale trunks on the left.
-- Targets: used on some stretches of shore, not everywhere; the fringe is grass and moss, not bare litter (needs a free Fab grass); fallen logs on the fringe, not only in the forest.
+- Targets: used on some stretches of shore, not everywhere; the fringe is grass and moss, not bare litter (needs a Fab grass); fallen logs on the fringe, not only in the forest.
 
 ### edge_in_05.png — Midjourney, `edge_in` gradual-thinning variant, image 3 of 4
 - Take: **lone, large beech standing out on the beach**, roots spread over the sand, one right at the waterline with mossy roots; branchy driftwood piled at the forest foot.
